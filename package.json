@@ -1,0 +1,22 @@
+{
+  "name": "kdp-ebook-cover-starter",
+  "version": "1.0.0",
+  "description": "Dependency-free starter for KDP-ready ebook cover concepts, SVG exports, and client review sheets.",
+  "type": "module",
+  "bin": {
+    "kdp-cover": "./src/cli.mjs"
+  },
+  "scripts": {
+    "demo": "node src/cli.mjs examples/sample-brief.json --out examples/dist",
+    "test": "node --test"
+  },
+  "keywords": [
+    "kdp",
+    "ebook",
+    "cover-design",
+    "svg",
+    "publishing",
+    "kindle"
+  ],
+  "license": "MIT"
+}

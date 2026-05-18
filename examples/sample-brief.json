@@ -1,0 +1,41 @@
+{
+  "project": {
+    "client": "Aster Lane Publishing",
+    "format": "Kindle ebook cover",
+    "trim": "1600x2560",
+    "notes": "Minimalist nonfiction covers for Amazon KDP testing."
+  },
+  "brand": {
+    "palette": ["#101820", "#f2f0ea", "#24c6a8", "#ff6b4a", "#d7b56d"],
+    "type": "system sans-serif"
+  },
+  "covers": [
+    {
+      "slug": "insurance-innovation",
+      "title": "Insurance Innovation",
+      "subtitle": "Risk products for an automated economy",
+      "author": "Mara Ellison",
+      "theme": "interlocking policy layers and signal lines",
+      "mood": "calm, precise, executive",
+      "palette": ["#101820", "#f2f0ea", "#24c6a8", "#d7b56d"]
+    },
+    {
+      "slug": "cyber-risk-playbook",
+      "title": "Cyber Risk Playbook",
+      "subtitle": "Board-level decisions for volatile systems",
+      "author": "Evan Rook",
+      "theme": "shield grid, breach path, boardroom restraint",
+      "mood": "urgent but controlled",
+      "palette": ["#151515", "#f7f3e8", "#ff6b4a", "#24c6a8"]
+    },
+    {
+      "slug": "ai-transformation-field-guide",
+      "title": "AI Transformation Field Guide",
+      "subtitle": "Practical operating models for digital teams",
+      "author": "Nia Calder",
+      "theme": "modular roadmap blocks and human-machine signal",
+      "mood": "optimistic, clean, practical",
+      "palette": ["#0b1320", "#f6f1e7", "#7bdff2", "#f2c14e"]
+    }
+  ]
+}

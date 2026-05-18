@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2560" viewBox="0 0 1600 2560" role="img" aria-labelledby="title desc">
+  <title id="title">AI Transformation Field Guide ebook cover</title>
+  <desc id="desc">modular roadmap blocks and human-machine signal</desc>
+  <style>
+    .kicker { font: 700 38px Arial, Helvetica, sans-serif; letter-spacing: 0; text-transform: uppercase; }
+    .title { font: 900 132px Arial, Helvetica, sans-serif; letter-spacing: 0; }
+    .subtitle { font: 500 48px Arial, Helvetica, sans-serif; letter-spacing: 0; }
+    .author { font: 800 42px Arial, Helvetica, sans-serif; letter-spacing: 0; text-transform: uppercase; }
+    .small { font: 500 32px Arial, Helvetica, sans-serif; letter-spacing: 0; }
+  </style>
+  <rect width="1600" height="2560" fill="#0b1320"/>
+  <rect x="72" y="72" width="1456" height="2416" rx="0" fill="none" stroke="#f6f1e7" stroke-width="3" opacity="0.18"/>
+  
+    <circle cx="1225" cy="520" r="322" fill="#f6f1e7" opacity="0.055"/>
+    <circle cx="1225" cy="520" r="205" fill="none" stroke="#7bdff2" stroke-width="10" opacity="0.58"/>
+    <circle cx="1225" cy="520" r="90" fill="#f2c14e" opacity="0.72"/>
+    <rect x="1010" y="360" width="104" height="104" rx="18" fill="#f2c14e" opacity="0.25"/>
+    <rect x="1142" y="360" width="104" height="104" rx="18" fill="#7bdff2" opacity="0.28"/>
+    <rect x="1274" y="360" width="104" height="104" rx="18" fill="#f2c14e" opacity="0.14"/>
+    <rect x="1010" y="492" width="104" height="104" rx="18" fill="#7bdff2" opacity="0.18"/>
+    <rect x="1142" y="492" width="104" height="104" rx="18" fill="#f2c14e" opacity="0.21"/>
+    <rect x="1274" y="492" width="104" height="104" rx="18" fill="#7bdff2" opacity="0.25"/>
+    <rect x="1010" y="624" width="104" height="104" rx="18" fill="#f2c14e" opacity="0.28"/>
+    <rect x="1142" y="624" width="104" height="104" rx="18" fill="#7bdff2" opacity="0.14"/>
+    <rect x="1274" y="624" width="104" height="104" rx="18" fill="#f2c14e" opacity="0.18"/>
+    <path d="M126 450 L520 210 L826 450 L520 690 Z" fill="none" stroke="#7bdff2" stroke-width="9" opacity="0.68"/>
+    <path d="M190 450 L520 280 L760 450 L520 620 Z" fill="#f6f1e7" opacity="0.035"/>
+    <path d="M126 1720 C 420 1590, 560 1840, 870 1700 S 1250 1830, 1474 1688" fill="none" stroke="#f6f1e7" stroke-width="4" opacity="0.24"/>
+    <path d="M126 1798 C 420 1668, 560 1918, 870 1778 S 1250 1908, 1474 1766" fill="none" stroke="#7bdff2" stroke-width="4" opacity="0.24"/>
+    <path d="M126 1876 C 420 1746, 560 1996, 870 1856 S 1250 1986, 1474 1844" fill="none" stroke="#f6f1e7" stroke-width="4" opacity="0.24"/>
+    <path d="M126 1954 C 420 1824, 560 2074, 870 1934 S 1250 2064, 1474 1922" fill="none" stroke="#7bdff2" stroke-width="10" opacity="0.55"/>
+    <path d="M126 2032 C 420 1902, 560 2152, 870 2012 S 1250 2142, 1474 2000" fill="none" stroke="#f6f1e7" stroke-width="4" opacity="0.24"/>
+    <path d="M126 2110 C 420 1980, 560 2230, 870 2090 S 1250 2220, 1474 2078" fill="none" stroke="#7bdff2" stroke-width="4" opacity="0.24"/>
+    <path d="M126 2188 C 420 2058, 560 2308, 870 2168 S 1250 2298, 1474 2156" fill="none" stroke="#f6f1e7" stroke-width="4" opacity="0.24"/>
+    <rect x="126" y="2190" width="420" height="10" fill="#7bdff2"/>
+    <rect x="126" y="2228" width="270" height="10" fill="#f2c14e"/>
+  
+  <text x="126" y="300" class="kicker" fill="#7bdff2">Kindle ebook cover</text>
+  <text x="126" y="810" class="title" fill="#f6f1e7">AI Transformation</text>
+    <text x="126" y="964" class="title" fill="#f6f1e7">Field Guide</text>
+  <foreignObject x="126" y="1260" width="720" height="260">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font: 500 48px Arial, Helvetica, sans-serif; line-height: 1.18; color: #f6f1e7; opacity: .86;">Practical operating models for digital teams</div>
+  </foreignObject>
+  <text x="126" y="2326" class="author" fill="#f6f1e7">Nia Calder</text>
+  <text x="126" y="2388" class="small" fill="#f6f1e7" opacity="0.62">optimistic, clean, practical</text>
+</svg>
